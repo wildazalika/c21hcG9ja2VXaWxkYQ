@@ -12,39 +12,59 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Wilda =====
-[1]Wilda       |09:40:57 | 29-11-2026| login OK @wildazalika | score=3650 rank=2104
-[1]Wilda       |09:40:57 | 29-11-2026| serverTime=2026-11-29T09:40:57.000Z local=2026-11-29T09:40:57.881Z
+[1]Wilda       |10:50:00 | 30-11-2026| login OK @wildazalika | score=3690 rank=2095
+[1]Wilda       |10:50:00 | 30-11-2026| serverTime=2026-11-30T10:50:00.000Z local=2026-11-30T10:50:00.246Z
 --> [1]Wilda menjalankan: Claim Daily
-[1]Wilda       |09:40:59 | 29-11-2026| daily: OK +10 poin score=3660
---> [1]Wilda menjalankan: Auto All Tasks (3 pending)
-[1]Wilda       |09:41:00 | 29-11-2026| [1/3] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/wildazalika/status/2126974095732531552
-[1]Wilda       |09:41:00 | 29-11-2026| delay 10s...
-[1]Wilda       |09:41:12 | 29-11-2026| [2/3] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/wildazalika/status/2126974241545023273
-[1]Wilda       |09:41:12 | 29-11-2026| delay 10s...
-[1]Wilda       |09:41:24 | 29-11-2026| [3/3] 70909bab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212694893620436 | proof=https://x.com/wildazalika/status/2126974391552518831
-[1]Wilda       |09:41:24 | 29-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Wilda       |09:41:25 | 29-11-2026| [1/1] 4782e039 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4782e039-7a8b-40b8-b2e2-e8513efae1df","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2126948936204362 | proof=https://x.com/wildazalika/status/2126974432841859770
+[1]Wilda       |10:50:01 | 30-11-2026| daily: OK +10 poin score=3700
+--> [1]Wilda menjalankan: Auto All Tasks (13 pending)
+[1]Wilda       |10:50:03 | 30-11-2026| [1/13] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127353898969102007
+[1]Wilda       |10:50:03 | 30-11-2026| delay 10s...
+[1]Wilda       |10:50:15 | 30-11-2026| [2/13] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354234634836047
+[1]Wilda       |10:50:15 | 30-11-2026| delay 10s...
+[1]Wilda       |10:50:27 | 30-11-2026| [3/13] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354218126579155
+[1]Wilda       |10:50:27 | 30-11-2026| delay 10s...
+[1]Wilda       |10:50:40 | 30-11-2026| [4/13] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354129474559124
+[1]Wilda       |10:50:40 | 30-11-2026| delay 10s...
+[1]Wilda       |10:50:52 | 30-11-2026| [5/13] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354206621589340
+[1]Wilda       |10:50:52 | 30-11-2026| delay 10s...
+[1]Wilda       |10:51:03 | 30-11-2026| [6/13] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354386847999426
+[1]Wilda       |10:51:03 | 30-11-2026| delay 10s...
+[1]Wilda       |10:51:16 | 30-11-2026| [7/13] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354139128742025
+[1]Wilda       |10:51:16 | 30-11-2026| delay 10s...
+[1]Wilda       |10:51:27 | 30-11-2026| [8/13] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354311401272479
+[1]Wilda       |10:51:27 | 30-11-2026| delay 10s...
+[1]Wilda       |10:51:39 | 30-11-2026| [9/13] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354331653055715
+[1]Wilda       |10:51:39 | 30-11-2026| delay 10s...
+[1]Wilda       |10:51:51 | 30-11-2026| [10/13] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354343962631851
+[1]Wilda       |10:51:51 | 30-11-2026| delay 10s...
+[1]Wilda       |10:52:03 | 30-11-2026| [11/13] fefd4300 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354481901637925
+[1]Wilda       |10:52:03 | 30-11-2026| delay 10s...
+[1]Wilda       |10:52:15 | 30-11-2026| [12/13] cf66ed7b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354557762660712
+[1]Wilda       |10:52:15 | 30-11-2026| delay 10s...
+[1]Wilda       |10:52:27 | 30-11-2026| [13/13] 9e2b4046 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212734995287162 | proof=https://x.com/wildazalika/status/2127354667414081927
+[1]Wilda       |10:52:27 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Wilda       |10:52:29 | 30-11-2026| [1/1] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"8ce4ff00-8007-493b-896d-6bdb68823a53","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127349952871629 | proof=https://x.com/wildazalika/status/2127354545640366062
 --> [1]Wilda menjalankan: Watch Anime
-[1]Wilda       |09:41:26 | 29-11-2026| watch: semua video sudah completed
+[1]Wilda       |10:52:29 | 30-11-2026| watch: semua video sudah completed
 --> [1]Wilda menjalankan: Read Article
-[1]Wilda       |09:41:26 | 29-11-2026| news: 35/35 artikel selesai dibaca
-[1]Wilda       |09:41:27 | 29-11-2026| mint eligibility: {"userId":"1780944433254674432","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zwildaa","status":"submitted","revision":"6f6e245f-d967-4cf6-a724-4d317aa269c6",
-[1]Wilda       |09:41:27 | 29-11-2026| news: semua artikel sudah dibaca
+[1]Wilda       |10:52:30 | 30-11-2026| news: 35/35 artikel selesai dibaca
+[1]Wilda       |10:52:31 | 30-11-2026| mint eligibility: {"userId":"1780944433254674432","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@zwildaa","status":"submitted","revision":"6f6e245f-d967-4cf6-a724-4d317aa269c6",
+[1]Wilda       |10:52:31 | 30-11-2026| news: semua artikel sudah dibaca
 --> [1]Wilda menjalankan: Quiz Anime
 --> [1]Wilda menjalankan: Music Missions (realtime, bisa lama!)
-[1]Wilda       |09:41:28 | 29-11-2026| music: kedua misi sudah tercapai, stop
-[1]Wilda       |09:41:28 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Wilda       |09:41:28 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Wilda       |09:41:28 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Wilda       |10:52:32 | 30-11-2026| music: kedua misi sudah tercapai, stop
+[1]Wilda       |10:52:33 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Wilda       |10:52:33 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Wilda       |10:52:33 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Wilda menjalankan: Claim Missions
-[1]Wilda       |09:41:29 | 29-11-2026| mission music-listens-10: sudah diklaim
-[1]Wilda       |09:41:29 | 29-11-2026| mission music-minutes-30: sudah diklaim
-[1]Wilda       |09:41:29 | 29-11-2026| mission anime-completed-3: sudah diklaim
+[1]Wilda       |10:52:33 | 30-11-2026| mission music-listens-10: sudah diklaim
+[1]Wilda       |10:52:33 | 30-11-2026| mission music-minutes-30: sudah diklaim
+[1]Wilda       |10:52:33 | 30-11-2026| mission anime-completed-3: sudah diklaim
 --> [1]Wilda menjalankan: Check Eligibility
 
 --- eligibility [1]Wilda ---
-  @wildazalika | score=3650 rank=2104
-  tasks    [##############------] 7/10
+  @wildazalika | score=3690 rank=2095
+  tasks    [#######-------------] 7/20
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +75,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Wilda menjalankan: Read Manga
-[1]Wilda       |09:41:32 | 29-11-2026| manga: 0/13 chapter belum completed
+[1]Wilda       |10:52:35 | 30-11-2026| manga: 0/13 chapter belum completed
 --> [1]Wilda menjalankan: Get Gift
-[1]Wilda       |09:41:34 | 29-11-2026| gift: 3/12 belum diterima
-[1]Wilda       |09:41:34 | 29-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Wilda       |09:41:36 | 29-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Wilda       |09:41:39 | 29-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Wilda       |10:52:37 | 30-11-2026| gift: 3/12 belum diterima
+[1]Wilda       |10:52:38 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Wilda       |10:52:40 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Wilda       |10:52:43 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Wilda menjalankan: Setup Profile
-[1]Wilda       |09:41:42 | 29-11-2026| profile: bio="https://x.com/wildazalika" fav=oshi rewardAt=1791708836
-[1]Wilda       |09:41:42 | 29-11-2026| profile: bonus sudah diklaim, skip
+[1]Wilda       |10:52:45 | 30-11-2026| profile: bio="https://x.com/wildazalika" fav=oshi rewardAt=1791708836
+[1]Wilda       |10:52:45 | 30-11-2026| profile: bonus sudah diklaim, skip
 --> [1]Wilda menjalankan: Bind Wallet
-[1]Wilda       |09:41:42 | 29-11-2026| wallet: sudah terikat DEeYicsaYX... (solana)
+[1]Wilda       |10:52:46 | 30-11-2026| wallet: sudah terikat DEeYicsaYX... (solana)
 
 == RINGKASAN ==
-- Wilda: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Wilda: daily=claimed | tasks OK 14/14 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
